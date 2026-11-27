@@ -23,8 +23,8 @@
     ],
     "email_domain": "@ird.fr",
     "homepage": "https://jdzucker.github.io/en/",
-    "citedby": 26301,
-    "citedby5y": 12098,
+    "citedby": 26364,
+    "citedby5y": 12157,
     "hindex": 58,
     "hindex5y": 42,
     "i10index": 143,
@@ -35,27 +35,27 @@
         "2003": 95,
         "2004": 97,
         "2005": 310,
-        "2006": 234,
-        "2007": 362,
+        "2006": 233,
+        "2007": 363,
         "2008": 348,
         "2009": 466,
         "2010": 440,
         "2011": 467,
-        "2012": 485,
+        "2012": 486,
         "2013": 627,
-        "2014": 922,
+        "2014": 921,
         "2015": 1075,
-        "2016": 1322,
-        "2017": 1431,
-        "2018": 1316,
-        "2019": 1664,
-        "2020": 1919,
-        "2021": 2038,
-        "2022": 2257,
-        "2023": 2018,
-        "2024": 2004,
-        "2025": 1991,
-        "2026": 1760
+        "2016": 1324,
+        "2017": 1430,
+        "2018": 1320,
+        "2019": 1663,
+        "2020": 1918,
+        "2021": 2035,
+        "2022": 2260,
+        "2023": 2017,
+        "2024": 2006,
+        "2025": 1994,
+        "2026": 1814
     },
     "coauthors": [
         {
@@ -206,7 +206,7 @@
             },
             "filled": false,
             "author_pub_id": "bcrbZrEAAAAJ:ye4kPcJQO24C",
-            "num_citations": 5920,
+            "num_citations": 5931,
             "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=4960134577600991320",
             "cites_id": [
                 "4960134577600991320"
@@ -222,7 +222,7 @@
             },
             "filled": false,
             "author_pub_id": "bcrbZrEAAAAJ:VL0QpB8kHFEC",
-            "num_citations": 2429,
+            "num_citations": 2431,
             "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=3825072280776439219",
             "cites_id": [
                 "3825072280776439219"
@@ -238,7 +238,7 @@
             },
             "filled": false,
             "author_pub_id": "bcrbZrEAAAAJ:uwjMLcW8QH4C",
-            "num_citations": 2387,
+            "num_citations": 2398,
             "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=4037088240402372562",
             "cites_id": [
                 "4037088240402372562"
@@ -286,7 +286,7 @@
             },
             "filled": false,
             "author_pub_id": "bcrbZrEAAAAJ:d1gkVwhDpl0C",
-            "num_citations": 837,
+            "num_citations": 838,
             "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=329015657004643236",
             "cites_id": [
                 "329015657004643236"
@@ -302,7 +302,7 @@
             },
             "filled": false,
             "author_pub_id": "bcrbZrEAAAAJ:MXK_kJrjxJIC",
-            "num_citations": 751,
+            "num_citations": 752,
             "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=10830389868334239710",
             "cites_id": [
                 "10830389868334239710"
@@ -334,7 +334,7 @@
             },
             "filled": false,
             "author_pub_id": "bcrbZrEAAAAJ:pQthLKZIaNQC",
-            "num_citations": 559,
+            "num_citations": 561,
             "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=2813223613248653418",
             "cites_id": [
                 "2813223613248653418"
@@ -350,7 +350,7 @@
             },
             "filled": false,
             "author_pub_id": "bcrbZrEAAAAJ:5ugPr518TE4C",
-            "num_citations": 519,
+            "num_citations": 522,
             "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=10378884217548512341",
             "cites_id": [
                 "10378884217548512341"
@@ -366,7 +366,7 @@
             },
             "filled": false,
             "author_pub_id": "bcrbZrEAAAAJ:vfT5ieZw1WcC",
-            "num_citations": 488,
+            "num_citations": 491,
             "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=14687288148946464799",
             "cites_id": [
                 "14687288148946464799"
@@ -382,7 +382,7 @@
             },
             "filled": false,
             "author_pub_id": "bcrbZrEAAAAJ:B_SudGh4-BUC",
-            "num_citations": 331,
+            "num_citations": 338,
             "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=13171901044078990545",
             "cites_id": [
                 "13171901044078990545"
@@ -398,7 +398,7 @@
             },
             "filled": false,
             "author_pub_id": "bcrbZrEAAAAJ:2yHMXrjStuAC",
-            "num_citations": 321,
+            "num_citations": 322,
             "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=4034720906633938825",
             "cites_id": [
                 "4034720906633938825"
@@ -430,7 +430,7 @@
             },
             "filled": false,
             "author_pub_id": "bcrbZrEAAAAJ:qyimiW2FXDQC",
-            "num_citations": 289,
+            "num_citations": 291,
             "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=11065277956410945766",
             "cites_id": [
                 "11065277956410945766"
@@ -478,7 +478,7 @@
             },
             "filled": false,
             "author_pub_id": "bcrbZrEAAAAJ:a0OBvERweLwC",
-            "num_citations": 233,
+            "num_citations": 234,
             "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=14354148941155993296",
             "cites_id": [
                 "14354148941155993296"
@@ -527,16 +527,16 @@
             },
             "filled": false,
             "author_pub_id": "bcrbZrEAAAAJ:eq2jaN3J8jMC",
-            "num_citations": 200,
-            "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=14216759856913562494,4255439994319807336,7755929142087651254,7826520172037300786,14571078780597880900,14375730825237758126,11165149182627313008,8947894022253089553,8799249797134598360,8013492517941642829,2722683694507753204",
+            "num_citations": 201,
+            "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=14216759856913562494,4255439994319807336,7755929142087651254,11165149182627313008,7826520172037300786,14571078780597880900,14375730825237758126,8947894022253089553,8799249797134598360,8013492517941642829,2722683694507753204",
             "cites_id": [
                 "14216759856913562494",
                 "4255439994319807336",
                 "7755929142087651254",
+                "11165149182627313008",
                 "7826520172037300786",
                 "14571078780597880900",
                 "14375730825237758126",
-                "11165149182627313008",
                 "8947894022253089553",
                 "8799249797134598360",
                 "8013492517941642829",
@@ -569,7 +569,7 @@
             },
             "filled": false,
             "author_pub_id": "bcrbZrEAAAAJ:Ib8FQH8mdS0C",
-            "num_citations": 185,
+            "num_citations": 184,
             "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=6992386100423750154",
             "cites_id": [
                 "6992386100423750154"
@@ -585,7 +585,7 @@
             },
             "filled": false,
             "author_pub_id": "bcrbZrEAAAAJ:kiFE3DPpsncC",
-            "num_citations": 172,
+            "num_citations": 174,
             "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=8264865092683542917",
             "cites_id": [
                 "8264865092683542917"
@@ -601,7 +601,7 @@
             },
             "filled": false,
             "author_pub_id": "bcrbZrEAAAAJ:kVZqXsXrJl0C",
-            "num_citations": 168,
+            "num_citations": 169,
             "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=15241149048806187442",
             "cites_id": [
                 "15241149048806187442"
@@ -633,7 +633,7 @@
             },
             "filled": false,
             "author_pub_id": "bcrbZrEAAAAJ:ziRtHtnO-_kC",
-            "num_citations": 163,
+            "num_citations": 162,
             "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=5846082911174172126",
             "cites_id": [
                 "5846082911174172126"
@@ -730,7 +730,7 @@
             },
             "filled": false,
             "author_pub_id": "bcrbZrEAAAAJ:3fE2CSJIrl8C",
-            "num_citations": 112,
+            "num_citations": 113,
             "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=1678853580318124097",
             "cites_id": [
                 "1678853580318124097"
@@ -772,6 +772,22 @@
             "container_type": "Publication",
             "source": "AUTHOR_PUBLICATION_ENTRY",
             "bib": {
+                "title": "The FAT score, a fibrosis score of adipose tissue: predicting weight-loss outcome after gastric bypass",
+                "pub_year": "2017",
+                "citation": "The Journal of Clinical Endocrinology & Metabolism 102 (7), 2443-2453, 2017"
+            },
+            "filled": false,
+            "author_pub_id": "bcrbZrEAAAAJ:UbXTy9l1WKIC",
+            "num_citations": 104,
+            "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=4523551520032194092",
+            "cites_id": [
+                "4523551520032194092"
+            ]
+        },
+        {
+            "container_type": "Publication",
+            "source": "AUTHOR_PUBLICATION_ENTRY",
+            "bib": {
                 "title": "MetaHIT consortium",
                 "pub_year": "2013",
                 "citation": "Richness of human gut microbiome correlates with metabolic markers. Nature \u2026, 2013"
@@ -788,16 +804,16 @@
             "container_type": "Publication",
             "source": "AUTHOR_PUBLICATION_ENTRY",
             "bib": {
-                "title": "The FAT score, a fibrosis score of adipose tissue: predicting weight-loss outcome after gastric bypass",
-                "pub_year": "2017",
-                "citation": "The Journal of Clinical Endocrinology & Metabolism 102 (7), 2443-2453, 2017"
+                "title": "Evidence of a causal and modifiable relationship between kidney function and circulating trimethylamine N-oxide",
+                "pub_year": "2023",
+                "citation": "Nature Communications 14 (1), 5843, 2023"
             },
             "filled": false,
-            "author_pub_id": "bcrbZrEAAAAJ:UbXTy9l1WKIC",
-            "num_citations": 103,
-            "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=4523551520032194092",
+            "author_pub_id": "bcrbZrEAAAAJ:6gD0efnhv6MC",
+            "num_citations": 101,
+            "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=4293226937348015140",
             "cites_id": [
-                "4523551520032194092"
+                "4293226937348015140"
             ]
         },
         {
@@ -830,22 +846,6 @@
             "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=5005191287598863423",
             "cites_id": [
                 "5005191287598863423"
-            ]
-        },
-        {
-            "container_type": "Publication",
-            "source": "AUTHOR_PUBLICATION_ENTRY",
-            "bib": {
-                "title": "Evidence of a causal and modifiable relationship between kidney function and circulating trimethylamine N-oxide",
-                "pub_year": "2023",
-                "citation": "Nature Communications 14 (1), 5843, 2023"
-            },
-            "filled": false,
-            "author_pub_id": "bcrbZrEAAAAJ:6gD0efnhv6MC",
-            "num_citations": 99,
-            "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=4293226937348015140",
-            "cites_id": [
-                "4293226937348015140"
             ]
         },
         {
@@ -948,6 +948,22 @@
             "container_type": "Publication",
             "source": "AUTHOR_PUBLICATION_ENTRY",
             "bib": {
+                "title": "In Vivo Epinephrine-Mediated Regulation of Gene Expression in Human Skeletal Muscle",
+                "pub_year": "2004",
+                "citation": "The Journal of Clinical Endocrinology & Metabolism 89 (5), 2000-2014, 2004"
+            },
+            "filled": false,
+            "author_pub_id": "bcrbZrEAAAAJ:Y0pCki6q_DkC",
+            "num_citations": 78,
+            "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=17921132419196809061",
+            "cites_id": [
+                "17921132419196809061"
+            ]
+        },
+        {
+            "container_type": "Publication",
+            "source": "AUTHOR_PUBLICATION_ENTRY",
+            "bib": {
                 "title": "The accuracy versus interpretability trade-off in fraud detection model",
                 "pub_year": "2021",
                 "citation": "Data & Policy 3, e12, 2021"
@@ -958,22 +974,6 @@
             "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=14738416553158603994",
             "cites_id": [
                 "14738416553158603994"
-            ]
-        },
-        {
-            "container_type": "Publication",
-            "source": "AUTHOR_PUBLICATION_ENTRY",
-            "bib": {
-                "title": "In Vivo Epinephrine-Mediated Regulation of Gene Expression in Human Skeletal Muscle",
-                "pub_year": "2004",
-                "citation": "The Journal of Clinical Endocrinology & Metabolism 89 (5), 2000-2014, 2004"
-            },
-            "filled": false,
-            "author_pub_id": "bcrbZrEAAAAJ:Y0pCki6q_DkC",
-            "num_citations": 77,
-            "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=17921132419196809061",
-            "cites_id": [
-                "17921132419196809061"
             ]
         },
         {
@@ -1173,22 +1173,6 @@
             "container_type": "Publication",
             "source": "AUTHOR_PUBLICATION_ENTRY",
             "bib": {
-                "title": "Prediction of long-term diabetes remission after RYGB, sleeve gastrectomy, and adjustable gastric banding using DiaRem and advanced-DiaRem scores",
-                "pub_year": "2019",
-                "citation": "Obesity surgery 29 (3), 796-804, 2019"
-            },
-            "filled": false,
-            "author_pub_id": "bcrbZrEAAAAJ:GKX6TSFDq9oC",
-            "num_citations": 57,
-            "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=16843853163478355098",
-            "cites_id": [
-                "16843853163478355098"
-            ]
-        },
-        {
-            "container_type": "Publication",
-            "source": "AUTHOR_PUBLICATION_ENTRY",
-            "bib": {
                 "title": "ESCAPE: exploring by simulation cities awareness on population evacuation",
                 "pub_year": "2019",
                 "citation": "ISCRAM, 2019"
@@ -1199,6 +1183,22 @@
             "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=16851181999795835628",
             "cites_id": [
                 "16851181999795835628"
+            ]
+        },
+        {
+            "container_type": "Publication",
+            "source": "AUTHOR_PUBLICATION_ENTRY",
+            "bib": {
+                "title": "Prediction of long-term diabetes remission after RYGB, sleeve gastrectomy, and adjustable gastric banding using DiaRem and advanced-DiaRem scores",
+                "pub_year": "2019",
+                "citation": "Obesity surgery 29 (3), 796-804, 2019"
+            },
+            "filled": false,
+            "author_pub_id": "bcrbZrEAAAAJ:GKX6TSFDq9oC",
+            "num_citations": 56,
+            "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=16843853163478355098",
+            "cites_id": [
+                "16843853163478355098"
             ]
         },
         {
@@ -1349,6 +1349,22 @@
             "container_type": "Publication",
             "source": "AUTHOR_PUBLICATION_ENTRY",
             "bib": {
+                "title": "Protein supplementation during an energy-restricted diet induces visceral fat loss and gut microbiota amino acid metabolism activation: a randomized trial",
+                "pub_year": "2021",
+                "citation": "Scientific Reports 11 (1), 15620, 2021"
+            },
+            "filled": false,
+            "author_pub_id": "bcrbZrEAAAAJ:327GGIiaIgIC",
+            "num_citations": 46,
+            "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=14672958580692620796",
+            "cites_id": [
+                "14672958580692620796"
+            ]
+        },
+        {
+            "container_type": "Publication",
+            "source": "AUTHOR_PUBLICATION_ENTRY",
+            "bib": {
                 "title": "An operational meta-model for handling multiple scales in agent-based simulations",
                 "pub_year": "2012",
                 "citation": "2012 IEEE RIVF International Conference on Computing & Communication \u2026, 2012"
@@ -1381,22 +1397,6 @@
             "container_type": "Publication",
             "source": "AUTHOR_PUBLICATION_ENTRY",
             "bib": {
-                "title": "Protein supplementation during an energy-restricted diet induces visceral fat loss and gut microbiota amino acid metabolism activation: a randomized trial",
-                "pub_year": "2021",
-                "citation": "Scientific Reports 11 (1), 15620, 2021"
-            },
-            "filled": false,
-            "author_pub_id": "bcrbZrEAAAAJ:327GGIiaIgIC",
-            "num_citations": 44,
-            "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=14672958580692620796",
-            "cites_id": [
-                "14672958580692620796"
-            ]
-        },
-        {
-            "container_type": "Publication",
-            "source": "AUTHOR_PUBLICATION_ENTRY",
-            "bib": {
                 "title": "Learning structurally indeterminate clauses",
                 "pub_year": "1998",
                 "citation": "International Conference on Inductive Logic Programming, 235-244, 1998"
@@ -1407,6 +1407,22 @@
             "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=1038722208396454777",
             "cites_id": [
                 "1038722208396454777"
+            ]
+        },
+        {
+            "container_type": "Publication",
+            "source": "AUTHOR_PUBLICATION_ENTRY",
+            "bib": {
+                "title": "Integrating llm in agent-based social simulation: Opportunities and challenges",
+                "pub_year": "2025",
+                "citation": "arXiv preprint arXiv:2507.19364, 2025"
+            },
+            "filled": false,
+            "author_pub_id": "bcrbZrEAAAAJ:M9BB6krhjY8C",
+            "num_citations": 43,
+            "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=16253075281275702681",
+            "cites_id": [
+                "16253075281275702681"
             ]
         },
         {
@@ -1440,22 +1456,6 @@
             "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=10559751519559634818",
             "cites_id": [
                 "10559751519559634818"
-            ]
-        },
-        {
-            "container_type": "Publication",
-            "source": "AUTHOR_PUBLICATION_ENTRY",
-            "bib": {
-                "title": "Integrating llm in agent-based social simulation: Opportunities and challenges",
-                "pub_year": "2025",
-                "citation": "arXiv preprint arXiv:2507.19364, 2025"
-            },
-            "filled": false,
-            "author_pub_id": "bcrbZrEAAAAJ:M9BB6krhjY8C",
-            "num_citations": 42,
-            "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=16253075281275702681",
-            "cites_id": [
-                "16253075281275702681"
             ]
         },
         {
@@ -1671,6 +1671,22 @@
             "container_type": "Publication",
             "source": "AUTHOR_PUBLICATION_ENTRY",
             "bib": {
+                "title": "Ecgrecover: a deep learning approach for electrocardiogram signal completion",
+                "pub_year": "2025",
+                "citation": "Proceedings of the 31st ACM SIGKDD Conference on Knowledge Discovery and \u2026, 2025"
+            },
+            "filled": false,
+            "author_pub_id": "bcrbZrEAAAAJ:YW75zINC-7AC",
+            "num_citations": 26,
+            "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=10068067266924769304",
+            "cites_id": [
+                "10068067266924769304"
+            ]
+        },
+        {
+            "container_type": "Publication",
+            "source": "AUTHOR_PUBLICATION_ENTRY",
+            "bib": {
                 "title": "AliBERT: A Pre-trained Language Model for French Biomedical Text",
                 "pub_year": "2023",
                 "citation": "The 22nd Workshop on Biomedical Natural Language Processing and BioNLP \u2026, 2023"
@@ -1751,22 +1767,6 @@
             "container_type": "Publication",
             "source": "AUTHOR_PUBLICATION_ENTRY",
             "bib": {
-                "title": "Ecgrecover: a deep learning approach for electrocardiogram signal completion",
-                "pub_year": "2025",
-                "citation": "Proceedings of the 31st ACM SIGKDD Conference on Knowledge Discovery and \u2026, 2025"
-            },
-            "filled": false,
-            "author_pub_id": "bcrbZrEAAAAJ:YW75zINC-7AC",
-            "num_citations": 24,
-            "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=10068067266924769304",
-            "cites_id": [
-                "10068067266924769304"
-            ]
-        },
-        {
-            "container_type": "Publication",
-            "source": "AUTHOR_PUBLICATION_ENTRY",
-            "bib": {
                 "title": "A meta-learning approach to ground symbols from visual percepts",
                 "pub_year": "2003",
                 "citation": "Robotics and Autonomous Systems 43 (2-3), 149-162, 2003"
@@ -1793,6 +1793,22 @@
             "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=939731050303192741",
             "cites_id": [
                 "939731050303192741"
+            ]
+        },
+        {
+            "container_type": "Publication",
+            "source": "AUTHOR_PUBLICATION_ENTRY",
+            "bib": {
+                "title": "Comparative analysis of the duodenojejunal microbiome with the oral and fecal microbiomes reveals its stronger association with obesity and nutrition",
+                "pub_year": "2024",
+                "citation": "Gut Microbes 16 (1), 2405547, 2024"
+            },
+            "filled": false,
+            "author_pub_id": "bcrbZrEAAAAJ:F2VeH06lQh8C",
+            "num_citations": 23,
+            "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=13068260603345891392",
+            "cites_id": [
+                "13068260603345891392"
             ]
         },
         {
@@ -1847,16 +1863,16 @@
             "container_type": "Publication",
             "source": "AUTHOR_PUBLICATION_ENTRY",
             "bib": {
-                "title": "Comparative analysis of the duodenojejunal microbiome with the oral and fecal microbiomes reveals its stronger association with obesity and nutrition",
-                "pub_year": "2024",
-                "citation": "Gut Microbes 16 (1), 2405547, 2024"
+                "title": "A text-to-tabular approach to generate synthetic patient data using llms",
+                "pub_year": "2025",
+                "citation": "2025 IEEE 13th International Conference on Healthcare Informatics (ICHI), 18-29, 2025"
             },
             "filled": false,
-            "author_pub_id": "bcrbZrEAAAAJ:F2VeH06lQh8C",
+            "author_pub_id": "bcrbZrEAAAAJ:bjlTY1bLvvcC",
             "num_citations": 22,
-            "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=13068260603345891392",
+            "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=2040604634424539583",
             "cites_id": [
-                "13068260603345891392"
+                "2040604634424539583"
             ]
         },
         {
@@ -1921,22 +1937,6 @@
             "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=12781491873898482626",
             "cites_id": [
                 "12781491873898482626"
-            ]
-        },
-        {
-            "container_type": "Publication",
-            "source": "AUTHOR_PUBLICATION_ENTRY",
-            "bib": {
-                "title": "A text-to-tabular approach to generate synthetic patient data using llms",
-                "pub_year": "2025",
-                "citation": "2025 IEEE 13th International Conference on Healthcare Informatics (ICHI), 18-29, 2025"
-            },
-            "filled": false,
-            "author_pub_id": "bcrbZrEAAAAJ:bjlTY1bLvvcC",
-            "num_citations": 21,
-            "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=2040604634424539583",
-            "cites_id": [
-                "2040604634424539583"
             ]
         },
         {
@@ -2167,6 +2167,22 @@
             "container_type": "Publication",
             "source": "AUTHOR_PUBLICATION_ENTRY",
             "bib": {
+                "title": "Sim\u2010Net: A multimodal fusion network using inferred 3D object shape point clouds from RGB images for 2D classification",
+                "pub_year": "2025",
+                "citation": "IET Computer Vision 19 (1), e70036, 2025"
+            },
+            "filled": false,
+            "author_pub_id": "bcrbZrEAAAAJ:3xcwCnWquLEC",
+            "num_citations": 15,
+            "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=16097135051392719015",
+            "cites_id": [
+                "16097135051392719015"
+            ]
+        },
+        {
+            "container_type": "Publication",
+            "source": "AUTHOR_PUBLICATION_ENTRY",
+            "bib": {
                 "title": "Noninvasive diagnosis of nonalcoholic steatohepatitis disease based on clinical decision support system",
                 "pub_year": "2013",
                 "citation": "MEDINFO 2013, 1178-1178, 2013"
@@ -2257,22 +2273,6 @@
             "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=15723373769228614253",
             "cites_id": [
                 "15723373769228614253"
-            ]
-        },
-        {
-            "container_type": "Publication",
-            "source": "AUTHOR_PUBLICATION_ENTRY",
-            "bib": {
-                "title": "Sim\u2010Net: A multimodal fusion network using inferred 3D object shape point clouds from RGB images for 2D classification",
-                "pub_year": "2025",
-                "citation": "IET Computer Vision 19 (1), e70036, 2025"
-            },
-            "filled": false,
-            "author_pub_id": "bcrbZrEAAAAJ:3xcwCnWquLEC",
-            "num_citations": 13,
-            "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=16097135051392719015",
-            "cites_id": [
-                "16097135051392719015"
             ]
         },
         {
@@ -2503,6 +2503,22 @@
             "container_type": "Publication",
             "source": "AUTHOR_PUBLICATION_ENTRY",
             "bib": {
+                "title": "PlantSAM: An object detection\u2010driven segmentation pipeline for herbarium specimens",
+                "pub_year": "2025",
+                "citation": "Applications in Plant Sciences 13 (6), e70034, 2025"
+            },
+            "filled": false,
+            "author_pub_id": "bcrbZrEAAAAJ:1vh4mnD7xAIC",
+            "num_citations": 9,
+            "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=9166608816933027979",
+            "cites_id": [
+                "9166608816933027979"
+            ]
+        },
+        {
+            "container_type": "Publication",
+            "source": "AUTHOR_PUBLICATION_ENTRY",
+            "bib": {
                 "title": "Towards a deep learning-powered herbarium image analysis platform",
                 "pub_year": "2024",
                 "citation": "Biodiversity Information Science and Standards 8, 223, 2024"
@@ -2529,38 +2545,6 @@
             "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=2955365187247421789",
             "cites_id": [
                 "2955365187247421789"
-            ]
-        },
-        {
-            "container_type": "Publication",
-            "source": "AUTHOR_PUBLICATION_ENTRY",
-            "bib": {
-                "title": "PlantSAM: An object detection\u2010driven segmentation pipeline for herbarium specimens",
-                "pub_year": "2025",
-                "citation": "Applications in Plant Sciences 13 (6), e70034, 2025"
-            },
-            "filled": false,
-            "author_pub_id": "bcrbZrEAAAAJ:1vh4mnD7xAIC",
-            "num_citations": 8,
-            "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=9166608816933027979",
-            "cites_id": [
-                "9166608816933027979"
-            ]
-        },
-        {
-            "container_type": "Publication",
-            "source": "AUTHOR_PUBLICATION_ENTRY",
-            "bib": {
-                "title": "Author Correction: Imidazole propionate is increased in diabetes and associated with dietary patterns and altered microbial ecology",
-                "pub_year": "2020",
-                "citation": "Nature communications 11 (1), 6448, 2020"
-            },
-            "filled": false,
-            "author_pub_id": "bcrbZrEAAAAJ:ItgTnG0mAXQC",
-            "num_citations": 8,
-            "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=14800739189084609574",
-            "cites_id": [
-                "14800739189084609574"
             ]
         },
         {
@@ -2722,6 +2706,22 @@
             "cites_id": [
                 "8209018789327565379",
                 "113569873588823060"
+            ]
+        },
+        {
+            "container_type": "Publication",
+            "source": "AUTHOR_PUBLICATION_ENTRY",
+            "bib": {
+                "title": "Author Correction: Imidazole propionate is increased in diabetes and associated with dietary patterns and altered microbial ecology",
+                "pub_year": "2020",
+                "citation": "Nature communications 11 (1), 6448, 2020"
+            },
+            "filled": false,
+            "author_pub_id": "bcrbZrEAAAAJ:ItgTnG0mAXQC",
+            "num_citations": 7,
+            "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=14800739189084609574",
+            "cites_id": [
+                "14800739189084609574"
             ]
         },
         {
@@ -2936,6 +2936,22 @@
             "container_type": "Publication",
             "source": "AUTHOR_PUBLICATION_ENTRY",
             "bib": {
+                "title": "ECGtizer: An open-source, fully automated pipeline for digitization and signal recovery from paper electrocardiograms",
+                "pub_year": "2026",
+                "citation": "Biomedical Signal Processing and Control 112, 108710, 2026"
+            },
+            "filled": false,
+            "author_pub_id": "bcrbZrEAAAAJ:lAkp0ULYU5cC",
+            "num_citations": 5,
+            "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=14854966207729479565",
+            "cites_id": [
+                "14854966207729479565"
+            ]
+        },
+        {
+            "container_type": "Publication",
+            "source": "AUTHOR_PUBLICATION_ENTRY",
+            "bib": {
                 "title": "Adapting tabPFN for zero-inflated metagenomic data",
                 "pub_year": "2024",
                 "citation": "NeurIPS 2024 Third Table Representation Learning Workshop, 2024"
@@ -3122,22 +3138,6 @@
             "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=16032001875098740172",
             "cites_id": [
                 "16032001875098740172"
-            ]
-        },
-        {
-            "container_type": "Publication",
-            "source": "AUTHOR_PUBLICATION_ENTRY",
-            "bib": {
-                "title": "ECGtizer: An open-source, fully automated pipeline for digitization and signal recovery from paper electrocardiograms",
-                "pub_year": "2026",
-                "citation": "Biomedical Signal Processing and Control 112, 108710, 2026"
-            },
-            "filled": false,
-            "author_pub_id": "bcrbZrEAAAAJ:lAkp0ULYU5cC",
-            "num_citations": 4,
-            "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=14854966207729479565",
-            "cites_id": [
-                "14854966207729479565"
             ]
         },
         {
@@ -3784,6 +3784,22 @@
             "container_type": "Publication",
             "source": "AUTHOR_PUBLICATION_ENTRY",
             "bib": {
+                "title": "Perception-based granularity levels in concept representation",
+                "pub_year": "2000",
+                "citation": "International Symposium on Methodologies for Intelligent Systems, 409-416, 2000"
+            },
+            "filled": false,
+            "author_pub_id": "bcrbZrEAAAAJ:maZDTaKrznsC",
+            "num_citations": 2,
+            "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=15732866525613291418",
+            "cites_id": [
+                "15732866525613291418"
+            ]
+        },
+        {
+            "container_type": "Publication",
+            "source": "AUTHOR_PUBLICATION_ENTRY",
+            "bib": {
                 "title": "Abstraction for Concept Representation",
                 "pub_year": "1998",
                 "citation": "The Fourth International Workshop on Multistrategy Learning (MSL'98), 1998"
@@ -3842,6 +3858,22 @@
             "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=2304460027941512726",
             "cites_id": [
                 "2304460027941512726"
+            ]
+        },
+        {
+            "container_type": "Publication",
+            "source": "AUTHOR_PUBLICATION_ENTRY",
+            "bib": {
+                "title": "MetagenBERT: a Transformer-based Architecture using Foundational genomic Large Language Models for novel Metagenome Representation",
+                "pub_year": "2026",
+                "citation": "arXiv preprint arXiv:2601.03295, 2026"
+            },
+            "filled": false,
+            "author_pub_id": "bcrbZrEAAAAJ:i4l3h6Pr8ZgC",
+            "num_citations": 1,
+            "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=6460573208194063573",
+            "cites_id": [
+                "6460573208194063573"
             ]
         },
         {
@@ -4168,22 +4200,6 @@
             "container_type": "Publication",
             "source": "AUTHOR_PUBLICATION_ENTRY",
             "bib": {
-                "title": "Perception-based granularity levels in concept representation",
-                "pub_year": "2000",
-                "citation": "International Symposium on Methodologies for Intelligent Systems, 409-416, 2000"
-            },
-            "filled": false,
-            "author_pub_id": "bcrbZrEAAAAJ:maZDTaKrznsC",
-            "num_citations": 1,
-            "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=15732866525613291418",
-            "cites_id": [
-                "15732866525613291418"
-            ]
-        },
-        {
-            "container_type": "Publication",
-            "source": "AUTHOR_PUBLICATION_ENTRY",
-            "bib": {
                 "title": "GranuLab: un laboratoire virtuel d'experimentations pour la d\u00e9couverte scientifique en physique granulaire",
                 "pub_year": "2000",
                 "citation": "RFIA'2000, 599-606, 2000"
@@ -4341,18 +4357,6 @@
             },
             "filled": false,
             "author_pub_id": "bcrbZrEAAAAJ:ahKOoLCzQxcC",
-            "num_citations": 0
-        },
-        {
-            "container_type": "Publication",
-            "source": "AUTHOR_PUBLICATION_ENTRY",
-            "bib": {
-                "title": "MetagenBERT: a Transformer-based Architecture using Foundational genomic Large Language Models for novel Metagenome Representation",
-                "pub_year": "2026",
-                "citation": "arXiv preprint arXiv:2601.03295, 2026"
-            },
-            "filled": false,
-            "author_pub_id": "bcrbZrEAAAAJ:i4l3h6Pr8ZgC",
             "num_citations": 0
         },
         {
@@ -5797,5 +5801,5 @@
         "available": 63,
         "not_available": 0
     },
-    "fetched_at": "2026-11-15T10:37:31Z"
+    "fetched_at": "2026-11-27T08:19:44Z"
 }
