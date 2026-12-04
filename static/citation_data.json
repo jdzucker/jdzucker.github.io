@@ -23,8 +23,8 @@
     ],
     "email_domain": "@ird.fr",
     "homepage": "https://jdzucker.github.io/en/",
-    "citedby": 26409,
-    "citedby5y": 12196,
+    "citedby": 26431,
+    "citedby5y": 12218,
     "hindex": 58,
     "hindex5y": 42,
     "i10index": 143,
@@ -40,22 +40,22 @@
         "2008": 348,
         "2009": 466,
         "2010": 440,
-        "2011": 469,
+        "2011": 468,
         "2012": 486,
         "2013": 629,
         "2014": 922,
         "2015": 1076,
         "2016": 1323,
-        "2017": 1430,
+        "2017": 1429,
         "2018": 1318,
         "2019": 1663,
         "2020": 1920,
-        "2021": 2038,
+        "2021": 2040,
         "2022": 2259,
-        "2023": 2014,
-        "2024": 2012,
-        "2025": 2000,
-        "2026": 1841
+        "2023": 2015,
+        "2024": 2013,
+        "2025": 2001,
+        "2026": 1858
     },
     "coauthors": [
         {
@@ -206,7 +206,7 @@
             },
             "filled": false,
             "author_pub_id": "bcrbZrEAAAAJ:ye4kPcJQO24C",
-            "num_citations": 5938,
+            "num_citations": 5943,
             "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=4960134577600991320",
             "cites_id": [
                 "4960134577600991320"
@@ -222,7 +222,7 @@
             },
             "filled": false,
             "author_pub_id": "bcrbZrEAAAAJ:VL0QpB8kHFEC",
-            "num_citations": 2433,
+            "num_citations": 2432,
             "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=3825072280776439219",
             "cites_id": [
                 "3825072280776439219"
@@ -302,7 +302,7 @@
             },
             "filled": false,
             "author_pub_id": "bcrbZrEAAAAJ:MXK_kJrjxJIC",
-            "num_citations": 754,
+            "num_citations": 755,
             "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=10830389868334239710",
             "cites_id": [
                 "10830389868334239710"
@@ -334,7 +334,7 @@
             },
             "filled": false,
             "author_pub_id": "bcrbZrEAAAAJ:pQthLKZIaNQC",
-            "num_citations": 565,
+            "num_citations": 566,
             "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=2813223613248653418",
             "cites_id": [
                 "2813223613248653418"
@@ -350,7 +350,7 @@
             },
             "filled": false,
             "author_pub_id": "bcrbZrEAAAAJ:5ugPr518TE4C",
-            "num_citations": 522,
+            "num_citations": 524,
             "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=10378884217548512341",
             "cites_id": [
                 "10378884217548512341"
@@ -398,7 +398,7 @@
             },
             "filled": false,
             "author_pub_id": "bcrbZrEAAAAJ:2yHMXrjStuAC",
-            "num_citations": 322,
+            "num_citations": 323,
             "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=4034720906633938825",
             "cites_id": [
                 "4034720906633938825"
@@ -430,7 +430,7 @@
             },
             "filled": false,
             "author_pub_id": "bcrbZrEAAAAJ:qyimiW2FXDQC",
-            "num_citations": 293,
+            "num_citations": 294,
             "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=11065277956410945766",
             "cites_id": [
                 "11065277956410945766"
@@ -446,7 +446,7 @@
             },
             "filled": false,
             "author_pub_id": "bcrbZrEAAAAJ:62L9AWR-SnwC",
-            "num_citations": 273,
+            "num_citations": 274,
             "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=16427416762941527892",
             "cites_id": [
                 "16427416762941527892"
@@ -569,7 +569,7 @@
             },
             "filled": false,
             "author_pub_id": "bcrbZrEAAAAJ:Ib8FQH8mdS0C",
-            "num_citations": 184,
+            "num_citations": 185,
             "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=6992386100423750154",
             "cites_id": [
                 "6992386100423750154"
@@ -746,7 +746,7 @@
             },
             "filled": false,
             "author_pub_id": "bcrbZrEAAAAJ:yG6gRY0c4kQC",
-            "num_citations": 108,
+            "num_citations": 110,
             "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=8533690587934320821",
             "cites_id": [
                 "8533690587934320821"
@@ -916,6 +916,22 @@
             "container_type": "Publication",
             "source": "AUTHOR_PUBLICATION_ENTRY",
             "bib": {
+                "title": "The accuracy versus interpretability trade-off in fraud detection model",
+                "pub_year": "2021",
+                "citation": "Data & Policy 3, e12, 2021"
+            },
+            "filled": false,
+            "author_pub_id": "bcrbZrEAAAAJ:I6TX2FUo6loC",
+            "num_citations": 79,
+            "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=14738416553158603994",
+            "cites_id": [
+                "14738416553158603994"
+            ]
+        },
+        {
+            "container_type": "Publication",
+            "source": "AUTHOR_PUBLICATION_ENTRY",
+            "bib": {
                 "title": "Gut microbiota profile of obese diabetic women submitted to Roux-en-Y gastric bypass and its association with food intake and postoperative diabetes remission",
                 "pub_year": "2020",
                 "citation": "Nutrients 12 (2), 278, 2020"
@@ -942,22 +958,6 @@
             "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=4518087447494901803",
             "cites_id": [
                 "4518087447494901803"
-            ]
-        },
-        {
-            "container_type": "Publication",
-            "source": "AUTHOR_PUBLICATION_ENTRY",
-            "bib": {
-                "title": "The accuracy versus interpretability trade-off in fraud detection model",
-                "pub_year": "2021",
-                "citation": "Data & Policy 3, e12, 2021"
-            },
-            "filled": false,
-            "author_pub_id": "bcrbZrEAAAAJ:I6TX2FUo6loC",
-            "num_citations": 78,
-            "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=14738416553158603994",
-            "cites_id": [
-                "14738416553158603994"
             ]
         },
         {
@@ -1018,7 +1018,7 @@
             },
             "filled": false,
             "author_pub_id": "bcrbZrEAAAAJ:hMod-77fHWUC",
-            "num_citations": 74,
+            "num_citations": 75,
             "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=5348420063255301063",
             "cites_id": [
                 "5348420063255301063"
@@ -1339,7 +1339,7 @@
             },
             "filled": false,
             "author_pub_id": "bcrbZrEAAAAJ:roLk4NBRz8UC",
-            "num_citations": 47,
+            "num_citations": 48,
             "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=17391843591861027094",
             "cites_id": [
                 "17391843591861027094"
@@ -1355,10 +1355,26 @@
             },
             "filled": false,
             "author_pub_id": "bcrbZrEAAAAJ:327GGIiaIgIC",
-            "num_citations": 46,
+            "num_citations": 47,
             "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=14672958580692620796",
             "cites_id": [
                 "14672958580692620796"
+            ]
+        },
+        {
+            "container_type": "Publication",
+            "source": "AUTHOR_PUBLICATION_ENTRY",
+            "bib": {
+                "title": "Integrating llm in agent-based social simulation: Opportunities and challenges",
+                "pub_year": "2025",
+                "citation": "arXiv preprint arXiv:2507.19364, 2025"
+            },
+            "filled": false,
+            "author_pub_id": "bcrbZrEAAAAJ:M9BB6krhjY8C",
+            "num_citations": 45,
+            "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=16253075281275702681",
+            "cites_id": [
+                "16253075281275702681"
             ]
         },
         {
@@ -1375,22 +1391,6 @@
             "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=11351060198085770016",
             "cites_id": [
                 "11351060198085770016"
-            ]
-        },
-        {
-            "container_type": "Publication",
-            "source": "AUTHOR_PUBLICATION_ENTRY",
-            "bib": {
-                "title": "Integrating llm in agent-based social simulation: Opportunities and challenges",
-                "pub_year": "2025",
-                "citation": "arXiv preprint arXiv:2507.19364, 2025"
-            },
-            "filled": false,
-            "author_pub_id": "bcrbZrEAAAAJ:M9BB6krhjY8C",
-            "num_citations": 44,
-            "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=16253075281275702681",
-            "cites_id": [
-                "16253075281275702681"
             ]
         },
         {
@@ -1574,6 +1574,22 @@
             "container_type": "Publication",
             "source": "AUTHOR_PUBLICATION_ENTRY",
             "bib": {
+                "title": "A provable algorithm for learning interpretable scoring systems",
+                "pub_year": "2018",
+                "citation": "International Conference on Artificial Intelligence and Statistics, 566-574, 2018"
+            },
+            "filled": false,
+            "author_pub_id": "bcrbZrEAAAAJ:TCU5Z9gcobAC",
+            "num_citations": 32,
+            "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=17215542013047057081",
+            "cites_id": [
+                "17215542013047057081"
+            ]
+        },
+        {
+            "container_type": "Publication",
+            "source": "AUTHOR_PUBLICATION_ENTRY",
+            "bib": {
                 "title": "Deep learning for metagenomic data: using 2d embeddings and convolutional neural networks",
                 "pub_year": "2017",
                 "citation": "arXiv preprint arXiv:1712.00244, 2017"
@@ -1590,29 +1606,13 @@
             "container_type": "Publication",
             "source": "AUTHOR_PUBLICATION_ENTRY",
             "bib": {
-                "title": "A provable algorithm for learning interpretable scoring systems",
-                "pub_year": "2018",
-                "citation": "International Conference on Artificial Intelligence and Statistics, 566-574, 2018"
-            },
-            "filled": false,
-            "author_pub_id": "bcrbZrEAAAAJ:TCU5Z9gcobAC",
-            "num_citations": 31,
-            "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=17215542013047057081",
-            "cites_id": [
-                "17215542013047057081"
-            ]
-        },
-        {
-            "container_type": "Publication",
-            "source": "AUTHOR_PUBLICATION_ENTRY",
-            "bib": {
                 "title": "Rounding methods for discrete linear classification",
                 "pub_year": "2013",
                 "citation": "International Conference on Machine Learning, 651-659, 2013"
             },
             "filled": false,
             "author_pub_id": "bcrbZrEAAAAJ:8AbLer7MMksC",
-            "num_citations": 31,
+            "num_citations": 32,
             "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=416158554532613751,6976584320765213019",
             "cites_id": [
                 "416158554532613751",
@@ -2055,6 +2055,22 @@
             "container_type": "Publication",
             "source": "AUTHOR_PUBLICATION_ENTRY",
             "bib": {
+                "title": "The fused lasso penalty for learning interpretable medical scoring systems",
+                "pub_year": "2017",
+                "citation": "2017 International Joint Conference on Neural Networks (IJCNN), 4504-4511, 2017"
+            },
+            "filled": false,
+            "author_pub_id": "bcrbZrEAAAAJ:aOEnwurrEPcC",
+            "num_citations": 18,
+            "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=16808708295157286532",
+            "cites_id": [
+                "16808708295157286532"
+            ]
+        },
+        {
+            "container_type": "Publication",
+            "source": "AUTHOR_PUBLICATION_ENTRY",
+            "bib": {
                 "title": "The niche reduction approach: an opportunity for optimal control of infectious diseases in low-income countries?",
                 "pub_year": "2014",
                 "citation": "BMC Public Health 14 (1), 753, 2014"
@@ -2097,22 +2113,6 @@
             "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=15724268004427858757",
             "cites_id": [
                 "15724268004427858757"
-            ]
-        },
-        {
-            "container_type": "Publication",
-            "source": "AUTHOR_PUBLICATION_ENTRY",
-            "bib": {
-                "title": "The fused lasso penalty for learning interpretable medical scoring systems",
-                "pub_year": "2017",
-                "citation": "2017 International Joint Conference on Neural Networks (IJCNN), 4504-4511, 2017"
-            },
-            "filled": false,
-            "author_pub_id": "bcrbZrEAAAAJ:aOEnwurrEPcC",
-            "num_citations": 17,
-            "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=16808708295157286532",
-            "cites_id": [
-                "16808708295157286532"
             ]
         },
         {
@@ -4295,6 +4295,18 @@
             "container_type": "Publication",
             "source": "AUTHOR_PUBLICATION_ENTRY",
             "bib": {
+                "title": "From the fluency fallacy to the micro-to-macro validity gap: opportunities and pitfalls of LLMs in social simulation",
+                "pub_year": "2026",
+                "citation": "Frontiers in Artificial Intelligence 9, 1988865, 2026"
+            },
+            "filled": false,
+            "author_pub_id": "bcrbZrEAAAAJ:nk1qRvIppk4C",
+            "num_citations": 0
+        },
+        {
+            "container_type": "Publication",
+            "source": "AUTHOR_PUBLICATION_ENTRY",
+            "bib": {
                 "title": "A comprehensive review of detection, optical character recognition, and structuring methods for herbarium label digitization",
                 "pub_year": "2026",
                 "citation": "Applications in Plant Sciences, e70084, 2026"
@@ -5813,8 +5825,8 @@
         }
     ],
     "public_access": {
-        "available": 63,
+        "available": 64,
         "not_available": 0
     },
-    "fetched_at": "2026-12-01T10:35:52Z"
+    "fetched_at": "2026-12-04T16:21:30Z"
 }
