@@ -422,7 +422,7 @@ body.dark .inserm-logo { filter: invert(1); }
 .former-table td { padding: .5rem .6rem; border-bottom: 1px solid var(--c-border); vertical-align: top; }
 .former-table tr:last-child td { border-bottom: none; }
 .former-table td:first-child { white-space: nowrap; color: var(--c-muted); font-variant-numeric: tabular-nums; }
-.former-table .defense-date { display: block; font-size: .72rem; color: var(--c-muted); opacity: .8; margin-top: .1rem; }
+.former-table .defense-date, .former-table .defense-place { display: block; font-size: .72rem; color: var(--c-muted); opacity: .8; margin-top: .1rem; }
 .former-table .thesis-title { font-style: italic; color: var(--c-muted); font-size: .78rem; display: block; margin-top: .15rem; }
 .former-table .current-pos { font-size: .78rem; color: var(--c-accent); margin-top: .1rem; display: block; }
 
