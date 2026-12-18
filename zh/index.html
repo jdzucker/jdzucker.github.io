@@ -273,6 +273,8 @@ a:hover { text-decoration: underline; }
 .former-table th { text-align: left; font-weight: 600; color: var(--ink-light); font-size: .7rem; letter-spacing: .04em; padding: .35rem .5rem; border-bottom: 1px solid var(--border-ink); }
 .former-table td { padding: .45rem .5rem; border-bottom: 1px solid rgba(26,17,1,.06); vertical-align: top; }
 .former-table tr:last-child td { border-bottom: none; }
+.former-table td:first-child { white-space: nowrap; color: var(--ink-light); }
+.defense-date { display: block; font-size: .7rem; color: var(--ink-light); opacity: .8; margin-top: .08rem; }
 .thesis-title { font-style: italic; color: var(--ink-light); font-size: .74rem; display: block; margin-top: .1rem; }
 .current-pos { font-size: .74rem; color: var(--seal); margin-top: .08rem; display: block; }
 
@@ -705,36 +707,36 @@ body.dark .inserm-logo { filter: invert(1); }
       <button id="formerToggle" class="former-toggle" type="button" aria-expanded="false" aria-controls="formerPanel">▶ 查看28位已畢業博士生</button>
       <div id="formerPanel" class="hidden">
         <table class="former-table">
-          <thead><tr><th>年份</th><th>姓名</th><th>論文主題與現職</th></tr></thead>
+          <thead><tr><th>年份 · 答辯</th><th>姓名</th><th>論文主題與現職</th></tr></thead>
           <tbody>
-            <tr><td>1997–2001</td><td><strong>Sébastien Mustière</strong></td><td><em class="thesis-title">Machine Learning for Cartographic Generalization</em><span class="current-pos">研究員，LaSTIG，IGN &amp; ENSG（巴黎）</span></td></tr>
-            <tr><td>1998–2001</td><td><strong>Yann Chevaleyre</strong></td><td><em class="thesis-title">Multiple-instance ML for Inductive Logic Programming</em><span class="current-pos">正教授，LAMSADE，巴黎多芬大學-PSL</span></td></tr>
-            <tr><td>1998–2002</td><td><strong>Laurent Breton</strong></td><td><em class="thesis-title">Computer Aided Discovery in Granular Physics</em><span class="current-pos">工業界項目負責人</span></td></tr>
-            <tr><td>1998–2002</td><td><strong>Mélanie Courtine</strong></td><td><em class="thesis-title">Abstraction for Unsupervised ML in functional genomics</em><span class="current-pos">副教授，巴黎第十三大學</span></td></tr>
-            <tr><td>1998–2002</td><td><strong>Nicolas Bredeche</strong></td><td><em class="thesis-title">Multiple-Representation Learning for robot perception</em><span class="current-pos">正教授，ISIR，索邦大學</span></td></tr>
-            <tr><td>2001–2005</td><td><strong>David Sheeren</strong></td><td><em class="thesis-title">Supervised Learning for Geographic Databases</em><span class="current-pos">正教授，DYNAFOR，INP-AgroToulouse/ENSAT</span></td></tr>
-            <tr><td>2003–2006</td><td><strong>Blaise Hanczar</strong></td><td><em class="thesis-title">Feature selection for ML from DNA Chips</em><span class="current-pos">正教授，IBISC，埃夫里大學（巴黎-薩克雷）</span></td></tr>
-            <tr><td>2004–2008</td><td><strong>Corneliu Henegar</strong></td><td><em class="thesis-title">Unsupervised Learning for Regulation Networks</em><span class="current-pos">副教授，UPEC &amp; Scripps Research，拉霍亞，加州</span></td></tr>
-            <tr><td>2004–2009</td><td><strong>Aydano Machado</strong></td><td><em class="thesis-title">Adaptative Transfer in Reinforcement Learning</em><span class="current-pos">正教授，UFAL計算機學院，巴西</span></td></tr>
-            <tr><td>2005–2009</td><td><strong>Ramzi Temani</strong></td><td><em class="thesis-title">Combining Data Sources for ML in obesity</em><span class="current-pos">研究科學家，西德拉醫學中心</span></td></tr>
+            <tr><td>1997–2001<span class="defense-date">2001年5月10日</span></td><td><strong>Sébastien Mustière</strong></td><td><em class="thesis-title">Machine Learning for Cartographic Generalization</em><span class="current-pos">研究員，LaSTIG，IGN &amp; ENSG（巴黎）</span></td></tr>
+            <tr><td>1998–2001<span class="defense-date">2001年12月20日</span></td><td><strong>Yann Chevaleyre</strong></td><td><em class="thesis-title">Multiple-instance ML for Inductive Logic Programming</em><span class="current-pos">正教授，LAMSADE，巴黎多芬大學-PSL</span></td></tr>
+            <tr><td>1998–2002<span class="defense-date">2002年1月24日</span></td><td><strong>Laurent Breton</strong></td><td><em class="thesis-title">Computer Aided Discovery in Granular Physics</em><span class="current-pos">工業界項目負責人</span></td></tr>
+            <tr><td>1998–2002<span class="defense-date">2002年12月13日</span></td><td><strong>Mélanie Courtine</strong></td><td><em class="thesis-title">Abstraction for Unsupervised ML in functional genomics</em><span class="current-pos">副教授，巴黎第十三大學</span></td></tr>
+            <tr><td>1998–2002<span class="defense-date">2002年12月12日</span></td><td><strong>Nicolas Bredeche</strong></td><td><em class="thesis-title">Multiple-Representation Learning for robot perception</em><span class="current-pos">正教授，ISIR，索邦大學</span></td></tr>
+            <tr><td>2001–2005<span class="defense-date">2005年5月20日</span></td><td><strong>David Sheeren</strong></td><td><em class="thesis-title">Supervised Learning for Geographic Databases</em><span class="current-pos">正教授，DYNAFOR，INP-AgroToulouse/ENSAT</span></td></tr>
+            <tr><td>2003–2006<span class="defense-date">2006年6月16日</span></td><td><strong>Blaise Hanczar</strong></td><td><em class="thesis-title">Feature selection for ML from DNA Chips</em><span class="current-pos">正教授，IBISC，埃夫里大學（巴黎-薩克雷）</span></td></tr>
+            <tr><td>2004–2008<span class="defense-date">2008年3月19日</span></td><td><strong>Corneliu Henegar</strong></td><td><em class="thesis-title">Unsupervised Learning for Regulation Networks</em><span class="current-pos">副教授，UPEC &amp; Scripps Research，拉霍亞，加州</span></td></tr>
+            <tr><td>2004–2009<span class="defense-date">2009年6月24日</span></td><td><strong>Aydano Machado</strong></td><td><em class="thesis-title">Adaptative Transfer in Reinforcement Learning</em><span class="current-pos">正教授，UFAL計算機學院，巴西</span></td></tr>
+            <tr><td>2005–2009<span class="defense-date">2009年6月23日</span></td><td><strong>Ramzi Temani</strong></td><td><em class="thesis-title">Combining Data Sources for ML in obesity</em><span class="current-pos">研究科學家，西德拉醫學中心</span></td></tr>
             <tr><td>2004–2009</td><td><strong>Ariel Bennis</strong></td><td><em class="thesis-title">Computer Aided Scientific Discovery from Post-Genomic Data</em><span class="current-pos">專利專家，以色列</span></td></tr>
-            <tr><td>2007–2011</td><td><strong>Edi Prifti</strong></td><td><em class="thesis-title">Integrative Bioinformatics for Complex Diseases</em><span class="current-pos">研究員，IRD UMMISCO / INSERM Nutriomics / 索邦大學</span></td></tr>
-            <tr><td>2007–2011</td><td><strong>Sajjad Ahmed Nadeem</strong></td><td><em class="thesis-title">Classification with reject-option for decision support</em><span class="current-pos">副教授，巴基斯坦</span></td></tr>
-            <tr><td>2006–2011</td><td><strong>Tran Nguyen Minh Thu</strong></td><td><em class="thesis-title">Association Rules Abstraction for Recommendation Systems</em><span class="current-pos">博士後 &amp; 講師，芹苴大學，越南</span></td></tr>
-            <tr><td>2010–2013</td><td><strong>Meriem Abdennour</strong></td><td><em class="thesis-title">ML for diagnosis of adipose tissue pathologies in obesity</em><span class="current-pos">研究工程師</span></td></tr>
-            <tr><td>2010–2014</td><td><strong>Thi Ngoc Anh</strong></td><td><em class="thesis-title">Dynamic Multilevel Modeling for rescue simulation</em><span class="current-pos">講師，USTH，河內</span></td></tr>
-            <tr><td>2011–2015</td><td><strong>David Dernoncourt</strong></td><td><em class="thesis-title">Stability of Feature Selection in ML for obesity</em><span class="current-pos">—</span></td></tr>
-            <tr><td>2010–2015</td><td><strong>Inès Hassoumi</strong></td><td><em class="thesis-title">Coupling Multi-agent Models for urban expansion</em><span class="current-pos">—</span></td></tr>
-            <tr><td>2011–2016</td><td><strong>Ho The Nhan</strong></td><td><em class="thesis-title">Parallelized Learning for multi-agent simulations</em><span class="current-pos">—</span></td></tr>
-            <tr><td>2013–2016</td><td><strong>Le Van Minh</strong></td><td><em class="thesis-title">ML for Tsunami evacuation sign placement</em><span class="current-pos">—</span></td></tr>
-            <tr><td>2015–2018</td><td><strong>Nguyen Thanh Hai</strong></td><td><em class="thesis-title">Deep learning of Metagenomics Data</em><span class="current-pos">研究員，越南芹苴大學</span></td></tr>
-            <tr><td>2015–2020</td><td><strong>Dao Minh Quang</strong></td><td><em class="thesis-title">Integrative BigData mining: metagenomics and metabolomics</em><span class="current-pos">—</span></td></tr>
-            <tr><td>2017–2021</td><td><strong>Maxence Queyrel</strong></td><td><em class="thesis-title">Sub-group Discovery and Deep Learning for Omics Data</em><span class="current-pos">機器學習工程師，Valeo（巴黎）</span></td></tr>
-            <tr><td>2020–2023</td><td><strong>Ahmad Fall</strong></td><td><em class="thesis-title">Explainability in Deep Learning for Cardiometabolic Diseases</em><span class="current-pos">研究工程師，IRD</span></td></tr>
-            <tr><td>2020–2024</td><td><strong>Théophile Bayet</strong></td><td><em class="thesis-title">Inclusivity of deep learning vision systems for the Global South</em><span class="current-pos">博士後研究員，索邦大學 / LIP6</span></td></tr>
+            <tr><td>2007–2011<span class="defense-date">2011年6月27日</span></td><td><strong>Edi Prifti</strong></td><td><em class="thesis-title">Integrative Bioinformatics for Complex Diseases</em><span class="current-pos">研究員，IRD UMMISCO / INSERM Nutriomics / 索邦大學</span></td></tr>
+            <tr><td>2007–2011<span class="defense-date">2011年10月20日</span></td><td><strong>Sajjad Ahmed Nadeem</strong></td><td><em class="thesis-title">Classification with reject-option for decision support</em><span class="current-pos">副教授，巴基斯坦</span></td></tr>
+            <tr><td>2006–2011<span class="defense-date">2011年10月18日</span></td><td><strong>Tran Nguyen Minh Thu</strong></td><td><em class="thesis-title">Association Rules Abstraction for Recommendation Systems</em><span class="current-pos">博士後 &amp; 講師，芹苴大學，越南</span></td></tr>
+            <tr><td>2010–2013<span class="defense-date">2013年12月19日</span></td><td><strong>Meriem Abdennour</strong></td><td><em class="thesis-title">ML for diagnosis of adipose tissue pathologies in obesity</em><span class="current-pos">研究工程師</span></td></tr>
+            <tr><td>2010–2014<span class="defense-date">2014年11月14日</span></td><td><strong>Thi Ngoc Anh</strong></td><td><em class="thesis-title">Dynamic Multilevel Modeling for rescue simulation</em><span class="current-pos">講師，USTH，河內</span></td></tr>
+            <tr><td>2011–2014<span class="defense-date">2014年10月15日</span></td><td><strong>David Dernoncourt</strong></td><td><em class="thesis-title">Stability of Feature Selection in ML for obesity</em><span class="current-pos">—</span></td></tr>
+            <tr><td>2010–2015<span class="defense-date">2015年2月</span></td><td><strong>Inès Hassoumi</strong></td><td><em class="thesis-title">Coupling Multi-agent Models for urban expansion</em><span class="current-pos">—</span></td></tr>
+            <tr><td>2011–2016<span class="defense-date">2016年6月27日</span></td><td><strong>Ho The Nhan</strong></td><td><em class="thesis-title">Parallelized Learning for multi-agent simulations</em><span class="current-pos">—</span></td></tr>
+            <tr><td>2013–2016<span class="defense-date">2016年12月13日</span></td><td><strong>Le Van Minh</strong></td><td><em class="thesis-title">ML for Tsunami evacuation sign placement</em><span class="current-pos">—</span></td></tr>
+            <tr><td>2015–2018<span class="defense-date">2018年9月26日</span></td><td><strong>Nguyen Thanh Hai</strong></td><td><em class="thesis-title">Deep learning of Metagenomics Data</em><span class="current-pos">研究員，越南芹苴大學</span></td></tr>
+            <tr><td>2015–2020<span class="defense-date">2020年1月23日</span></td><td><strong>Dao Minh Quang</strong></td><td><em class="thesis-title">Integrative BigData mining: metagenomics and metabolomics</em><span class="current-pos">—</span></td></tr>
+            <tr><td>2017–2021<span class="defense-date">2021年10月13日</span></td><td><strong>Maxence Queyrel</strong></td><td><em class="thesis-title">Sub-group Discovery and Deep Learning for Omics Data</em><span class="current-pos">機器學習工程師，Valeo（巴黎）</span></td></tr>
+            <tr><td>2020–2023<span class="defense-date">2023年11月29日</span></td><td><strong>Ahmad Fall</strong></td><td><em class="thesis-title">Explainability in Deep Learning for Cardiometabolic Diseases</em><span class="current-pos">研究工程師，IRD</span></td></tr>
+            <tr><td>2020–2024<span class="defense-date">2024年6月19日</span></td><td><strong>Théophile Bayet</strong></td><td><em class="thesis-title">Inclusivity of deep learning vision systems for the Global South</em><span class="current-pos">博士後研究員，索邦大學 / LIP6</span></td></tr>
             <tr><td>2021–2024</td><td><strong>Alex Lence</strong></td><td><em class="thesis-title">Generative models for synthetic ECGs — Torsades de Pointes risk</em><span class="current-pos">研究工程師，IRD/UMMISCO</span></td></tr>
-            <tr><td>2021–2025</td><td><strong>Gaspar Roy</strong></td><td><em class="thesis-title">End-to-end Transformer for disease prediction from metagenomics</em><span class="current-pos">博士後研究員，IRD/UMMISCO</span></td></tr>
-            <tr><td>2024–2026</td><td><strong>Noémie Muquet</strong></td><td><em class="thesis-title">JUNOM — digital twin for seabirds: deep learning for climate impact scenarios</em><span class="current-pos">2026年12月3日通過博士論文答辯（共同指導：Sophie Lanco）</span></td></tr>
+            <tr><td>2021–2025<span class="defense-date">2025年12月5日</span></td><td><strong>Gaspar Roy</strong></td><td><em class="thesis-title">End-to-end Transformer for disease prediction from metagenomics</em><span class="current-pos">博士後研究員，IRD/UMMISCO</span></td></tr>
+            <tr><td>2024–2026<span class="defense-date">2026年12月3日</span></td><td><strong>Noémie Muquet</strong></td><td><em class="thesis-title">JUNOM — digital twin for seabirds: deep learning for climate impact scenarios</em><span class="current-pos">—</span></td></tr>
           </tbody>
         </table>
       </div>
